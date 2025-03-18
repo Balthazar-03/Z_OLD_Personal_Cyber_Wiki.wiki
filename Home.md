@@ -9,7 +9,7 @@ It is meant to be an initial dump of information I want publicly accessible, so 
 - [CLI - File System Navigation](./CLI%20-%20File%20System%20Navigation.md)
 - [CLI - NMAP](./CLI%20-%20NMAP.md)
 - [WIRESHARK filter cheat sheet](./WIRESHARK%20filter%20cheat%20sheet.md)
-- [VIM (text editor) cheat sheet](./VIM)
+- [CLI - VIM (text editor) cheat sheet](./VIM)
 
 
 ## Useful websites:
