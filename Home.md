@@ -5,14 +5,12 @@ It is meant to be an initial dump of information I want publicly accessible, so 
 
 ## Contents
 
-%% Begin Waypoint %%
 - [§Github wiki (this page)](./%C2%A7Github%20wiki.md)
 - [CLI - File and Directory Modification](./CLI%20-%20File%20and%20Directory%20Modification.md)
 - [CLI - File System Navigation](./CLI%20-%20File%20System%20Navigation.md)
 - [CLI - NMAP](./CLI%20-%20NMAP.md)
 - [WIRESHARK filter cheat sheet](./WIRESHARK%20filter%20cheat%20sheet.md)
 
-%% End Waypoint %%
 
 ## Useful websites:
 
